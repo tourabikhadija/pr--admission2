@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+width: 100%;
+display:flex;
+justify-content: space-between;
+align-items: center;
+
+
+}
+ 
+ #recherch{
+ margin-left: 800px;
+} 
+
+.inrecher{
+  align-items: center;
+  margin-left: 0px;
+  width: 200px;
+  height: 20px;
+  border-radius: 8px;
+  border: 1px solid #080909;
+  background: #C0DEFA;
+ 
+}
+  #dark-mode{
+    width: 100%;
+    display: flex;
+   align-items: center;
+   padding: auto;
+   width: 40px; 
+} 
+.paragraph1{
+  position: relative;
+  height: 100%;
+}
+.paragraph1 p{
+  color:#E0EAF4;
+  top: 50%;
+  left: 35%;
+  align-items: center;
+  position: absolute;
+  font-size: 40px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#formulaire{
+
+  padding-top: 23px;
+  color: rgb(1, 1, 1);
+  flex-direction: column;
+  width: 600px;
+  margin: 50px 330px;
+  gap: 10px;
+  border: 3px solid #f8f8f8;
+  border-radius: 23px;
+  background: #C0DEFA;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.2);
+
+}
+.gl{
+  margin:20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+  
+}
+.gl input{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  background: linear-gradient(135deg,#FFFFFF 0%, #C0DEFA 16%, #009CB0 100%);
+  border-radius: 5px;
+  height: 30px;
+  width: 500px;
+  padding-right: 50px;
+}
+.gl label{
+  align-items: center;
+  font-size: 18px;
+  color: #020202;
+}
+#btajoute{
+  margin-left: 400px;
+  width: 160px;
+  height: 31px;
+  border-radius: 5px;
+  border: 1px solid #537B7D;
+  background: #06A2AA;
+  bottom: 23;
+}
+
+
+
+
+
+
+
+table{
+ border: 1px solid #022626;  
+
+}
+table td,th{
+border-bottom: 1px solid #022626;
+border-right: 1px solid #022626;
+}
